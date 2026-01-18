@@ -19,6 +19,9 @@ public class SalariedEmployeee extends Employeee {
 
     }
 
+    public SalariedEmployeee(String omar, double v, String cairo) {
+    }
+
     @Override
 
     public double getSalary() {
